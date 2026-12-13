@@ -1,45 +1,62 @@
-# 👋 Hi, I'm Nurul Islam
 
-### Senior Software Engineer | Full-Stack Engineer | Java Spring Boot| PHP - Laravel | React | Go| Rust| Next.js | System Architecture
 
-\<p align="center">   \<b>Building scalable software, SaaS platforms, enterprise systems, and modern web applications.\</b> \</p>
+# Hi, I'm Nurul Islam 👋
 
-\<p align="center">   \<a href="[https://www.devnurul.com/](https://www.devnurul.com/)">     \<img src="[https://img.shields.io/badge/Portfolio-devnurul.com-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-devnurul.com-0A66C2?style=for-the-badge\&logo=googlechrome\&logoColor=white)" />   \</a>   \<a href="[https://github.com/Nurulpro](https://github.com/Nurulpro)">     \<img src="[https://img.shields.io/badge/GitHub-Nurulpro-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Nurulpro-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="[https://gitlab.com/Nurulni](https://gitlab.com/Nurulni)">     \<img src="[https://img.shields.io/badge/GitLab-Nurulni-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white](https://img.shields.io/badge/GitLab-Nurulni-FC6D26?style=for-the-badge\&logo=gitlab\&logoColor=white)" />   \</a>   \<a href="[https://www.linkedin.com/in/devnurul/](https://www.linkedin.com/in/devnurul/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a> \</p>
+### Senior Software Engineer | Full-Stack Engineer | Laravel | PHP | React | Next.js | Java Spring Boot
+
+I'm a Full-Stack Software Engineer with 6+ years of experience designing and developing scalable web applications, enterprise solutions, and SaaS platforms. I specialize in backend engineering, modern frontend development, system architecture, and building practical software solutions for real-world business needs.
+
+- 💼 **Currently:** Senior Software Engineer at Paramount Group
+- 🚀 Experienced in ERP, HRM, SaaS, E-commerce, and business management platforms
+- 💻 Backend: PHP, Laravel, Java, Spring Boot
+- 🎨 Frontend: React, Next.js, Inertia.js
+- 🗄️ Database: MySQL, PostgreSQL
+- 🐳 DevOps & Tools: Docker, Git, GitHub, GitLab
+- 🌐 Portfolio: [www.devnurul.com](https://www.devnurul.com/)
 
 ---
 
-## 👨‍💻 About Me
+## 💼 Professional Experience
 
-I'm a Full-Stack Software Engineer with **6+ years of professional experience** designing, developing, and maintaining scalable web applications and business software.
+### Senior Software Engineer — Paramount Group
 
-Currently working as a **Senior Software Developer at Paramount Group**, leading full-stack development across enterprise ERP, HRM, and SaaS platforms.
+**April 2026 – Present**
 
-My expertise includes backend engineering, modern frontend development, multi-tenant SaaS architecture, API development, database design, and production infrastructure.
+- Working on enterprise-level ERP, HRM, and SaaS platforms.
+- Developing scalable backend applications using Laravel.
+- Building modern user interfaces with Inertia.js, React, and Next.js.
+- Working with PostgreSQL and Docker-based environments.
+- Contributing to system architecture, performance optimization, and maintainable software solutions.
 
-- 🔭 Leading enterprise software development at **Paramount Group**
-- 💻 Experienced in Laravel, PHP, React, Next.js, and JavaScript
-- 🏗️ Building multi-tenant SaaS, ERP, HRM, and e-commerce platforms
-- ⚙️ Experienced with REST APIs, Microservices, and system architecture
-- 🗄️ Working with PostgreSQL, MySQL, MongoDB, Redis, and SQLite
-- ☁️ Deploying and managing applications on AWS and DigitalOcean
-- 🐳 Working with Docker, Linux, Nginx, and production environments
-- ⚡ Exploring real-time applications using WebRTC, Pusher, and Redis
-- 🤝 Open to interesting collaborations, freelance projects, and remote opportunities
+### Software Engineer — Nexiby LLC
 
-🌐 **Portfolio:** [https://www.devnurul.com/](https://www.devnurul.com/)
+**July 2024 – March 2026**
 
-📫 **Email:** [wedevnurul@gmail.com](mailto\:wedevnurul@gmail.com)
+- Developed and maintained web applications and business solutions.
+- Worked on backend development, frontend integration, and database-driven features.
+- Collaborated with development teams to deliver reliable software products.
+
+### Software Engineer — 4axiz IT Ltd
+
+**October 2021 – June 2024**
+
+- Built and maintained web-based applications.
+- Implemented application features and backend functionality.
+- Worked on debugging, optimization, and improving user experience.
+
+### Web Developer — SysNet.Net
+
+**March 2019 – August 2021**
+
+- Developed and maintained web applications.
+- Implemented frontend and backend features.
+- Worked on website functionality, bug fixing, and maintenance.
 
 ---
 
 ## 🛠️ Technical Skills
 
 ### Backend Development
-
-
-
-
-
 
 
 
@@ -50,180 +67,121 @@ My expertise includes backend engineering, modern frontend development, multi-te
 
 
 
+\
 
 
+### Database & Storage
 
+\
+
+
+### Tools & Technologies
 
 
 
 \
 
-
-### Database & Caching
-
-
-
-
-
-\
-
-
-### DevOps & Cloud
-
-
-
-
-
-\
-
-
-### Tools & Integrations
-
-
-
-
-\
-
-
----
-
-## 🏢 Professional Experience
-
-### Senior Software Developer — Paramount Group
-
-**April 2026 – Present**
-
-- Leading full-stack development across enterprise ERP, HRM, and SaaS platforms.
-- Developing modern applications using Laravel, Inertia.js, React, and Next.js.
-- Working with PostgreSQL and Docker-based development and deployment environments.
-- Contributing to application architecture, system design, and technical decisions.
-
-### Software Developer — Nexiby LLC
-
-**July 2024 – March 2026**
-
-- Developed multi-tenant SaaS applications using Laravel, React, and Inertia.js.
-- Implemented real-time location tracking and communication features.
-- Integrated WebRTC, Pusher, and Redis.
-- Managed AWS infrastructure, including EC2 and S3.
-
-### Laravel Developer — 4axiz IT Ltd
-
-**October 2021 – June 2024**
-
-- Developed RESTful APIs and business applications using Laravel and MySQL.
-- Worked on microservices architecture for e-commerce applications.
-- Integrated Firebase push notifications.
-- Managed VPS infrastructure on DigitalOcean.
-- Implemented automated deployment workflows.
-
-### Junior Web Developer — SysNet.Net
-
-**March 2019 – August 2021**
-
-- Developed responsive websites using HTML, CSS, Bootstrap, and JavaScript.
-- Built web applications using CodeIgniter.
-- Developed and maintained WordPress websites.
-- Implemented interactive features using jQuery and AJAX.
 
 ---
 
 ## 🚀 Featured Projects
 
-### Enterprise & SaaS Applications
+### 1. BazarNao
 
-| Project                                              | Description                                                            | Technology                          |
-| ---------------------------------------------------- | ---------------------------------------------------------------------- | ----------------------------------- |
-| [Mount HRM](https://attendance.onaturalbd.com/login) | GPS-based attendance, leave management, and HR reporting platform      | Laravel, React, Inertia, PostgreSQL |
-| [ProHRFlow](https://prohrflow.com/)                  | Multi-tenant HR and recruitment SaaS with tenant isolation and billing | Laravel, SaaS Architecture, Stripe  |
-| [Mountasset](https://mountasset.com/login)           | Project management SaaS with task tracking and team collaboration      | Web Technologies                    |
-| [ShoJag](https://shojag.com/)                        | Smart safety management platform for web and mobile                    | Web & Mobile                        |
-| [DSK E-Loan](https://eloan.dskbangladesh.org/eloan)  | Digital microfinance and loan management platform                      | Web Technologies                    |
+**E-commerce Platform**
 
-### E-commerce & Business Applications
+An e-commerce project focused on online shopping and digital commerce.
 
-| Project                              | Description                                                                               |
-| ------------------------------------ | ----------------------------------------------------------------------------------------- |
-| [O'Natural](https://onaturalbd.com/) | Grocery e-commerce platform with ERP integration, built with Java Spring Boot and Next.js |
-| [Apparelio](https://apparelio.com/)  | Apparel e-commerce storefront with product catalog and checkout                           |
-| [DSK Mart](https://dskmart.com/)     | Multi-vendor e-commerce marketplace                                                       |
-| [BazarNao](https://bazarnao.com/)    | E-commerce platform with mobile application                                               |
+### 2. DSK E-Loan
 
-### Other Projects
+**Digital Micro-Finance Platform**
 
-| Project                                            | Description                                              |
-| -------------------------------------------------- | -------------------------------------------------------- |
-| [Image Expert 24](https://www.imageexpert24.com/)  | Professional image editing and order management platform |
-| [Paramount Solar](https://www.paramountsolar.net/) | Renewable energy corporate website                       |
-| [Lario](https://lario.sa/)                         | Fine dining restaurant management platform               |
-| [Restuly](https://restuly.com/)                    | Restaurant reservation system                            |
-| [Ritechs](https://ritechs.org/)                    | Learning management system                               |
-| [Gravel](https://letsgravel.com/)                  | Travel management platform                               |
-| [Desherkhabor24](https://desherkhabor24.com/)      | Online news portal                                       |
+A digital micro-finance platform that supports online loan applications and repayment tracking without requiring customers to visit a physical branch.
 
----
+### 3. Mount HRM
 
-## 🧠 Architecture & Engineering Interests
+**GPS-Based Attendance & HR Platform**
 
-- Multi-Tenant SaaS Architecture
-- Microservices & Modular Monoliths
-- RESTful API Design
-- Enterprise ERP & HRM Systems
-- Database Design & Optimization
-- Real-Time Communication & Tracking
-- Scalable E-commerce Architecture
-- Docker & Cloud Infrastructure
-- Application Security & Performance Optimization
+An HR management platform featuring GPS-based attendance, leave management, and month-end reporting for head-office and field teams, including attendance-device integration.
 
-### 📝 Technical Writing & Case Studies
+**Technology:** Laravel, Inertia.js, React, PostgreSQL
 
-I also enjoy documenting real-world engineering challenges and sharing practical development knowledge.
+[Read the Case Study](https://www.devnurul.com/blog/building-a-gps-based-attendance-system-lessons-from-a-real-hrm-platform)
 
-- [Designing Multi-Tenant SaaS Architecture with Laravel](https://www.devnurul.com/blog/designing-multi-tenant-saas-architecture-with-laravel)
-- [Building a GPS-Based Attendance System](https://www.devnurul.com/blog/building-a-gps-based-attendance-system-lessons-from-a-real-hrm-platform)
+### 4. O'Natural
+
+**Grocery E-commerce with ERP Backend**
+
+A grocery e-commerce solution integrated with an ERP backend.
+
+**Technology:** Java Spring Boot, Next.js, Docker
+
+### 5. ProHRFlow
+
+**Multi-Tenant HR & Recruitment SaaS**
+
+A multi-tenant HR and recruitment SaaS platform featuring subdomain-based tenancy, separate databases for tenants, applicant tracking, and Stripe billing.
+
+**Technology:** Laravel
+
+🌐 [Visit ProHRFlow](https://prohrflow.com/)
+
+[Read the Architecture Article](https://www.devnurul.com/blog/designing-multi-tenant-saas-architecture-with-laravel)
 
 ---
 
-## 📊 GitHub Statistics
+## ✍️ Technical Writing & Knowledge Sharing
 
-\<p align="center">   \<img height="165" src="[https://github-readme-stats-git-master-rickstaa.vercel.app/api?username=Nurulpro&show_icons=true&theme=default&hide_border=true](https://github-readme-stats-git-master-rickstaa.vercel.app/api?username=Nurulpro\&show_icons=true\&theme=default\&hide_border=true)" />   \<img height="165" src="[https://github-readme-stats-git-master-rickstaa.vercel.app/api/top-langs/?username=Nurulpro&layout=compact&theme=default&hide_border=true](https://github-readme-stats-git-master-rickstaa.vercel.app/api/top-langs/?username=Nurulpro\&layout=compact\&theme=default\&hide_border=true)" /> \</p>
+I enjoy sharing practical software engineering knowledge, architecture concepts, and lessons learned from real-world development.
 
-\<p align="center">   \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=Nurulpro&theme=default&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=Nurulpro\&theme=default\&hide_border=true)" /> \</p>
+Some topics I write about:
+
+- GPS-Based Attendance System Development
+- Multi-Tenant SaaS Architecture with Laravel
+- Software Architecture and System Design
+- Web Application Development
+- Security and Authentication
+- Modern Full-Stack Development
+
+🌐 Explore my articles: [devnurul.com](https://www.devnurul.com/)
 
 ---
 
 ## 🎓 Education
 
-- **Diploma in Web Development (WDPF)** — IsDB-BISEW IT Scholarship, Round 37 · 2018–2019
-- **Post-Graduation in Management** — Dhaka University (Dhaka College) · 2014–2015
+**Islamic Development Bank (IsDB)**
+
+\<!-- Add your specific degree, course, or program details here. -->
 
 ---
 
-## 🤝 Let's Connect
-
-I'm always interested in discussing software engineering, system architecture, SaaS development, and exciting technology projects.
+## 📊 GitHub Statistics
 
 \<p align="center">
-&#x20; \<a href="[https://www.devnurul.com/](https://www.devnurul.com/)">
-&#x20;   \<img src="[https://img.shields.io/badge/Portfolio-Visit_My_Website-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-Visit_My_Website-0A66C2?style=for-the-badge\&logo=googlechrome\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="mailto\:wedevnurul\@gmail.com">
-&#x20;   \<img src="[https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" />
-&#x20; \</a>
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=Nurulpro&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=Nurulpro\&show_icons=true\&theme=tokyonight\&hide_border=true)" alt="GitHub Statistics" />
 \</p>
 
-- 🌐 Website: [https://www.devnurul.com/](https://www.devnurul.com/)
-- 💼 LinkedIn: [https://www.linkedin.com/in/devnurul/](https://www.linkedin.com/in/devnurul/)
-- 🐙 GitHub: [https://github.com/Nurulpro](https://github.com/Nurulpro)
-- 🦊 GitLab: [https://gitlab.com/Nurulni](https://gitlab.com/Nurulni)
-- 📧 Email: [wedevnurul@gmail.com](mailto\:wedevnurul@gmail.com)
+\<p align="center">
+&#x20; \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=Nurulpro&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=Nurulpro\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak" />
+\</p>
+
+\<p align="center">
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Nurulpro&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Nurulpro\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top Languages" />
+\</p>
 
 ---
 
-\<p align="center">
-&#x20; \<i>"Great software is not just about writing code; it's about solving real-world problems through thoughtful engineering."\</i>
-\</p>
+## 🤝 Connect With Me
 
-\<p align="center">
-&#x20; ⭐ Thanks for visiting my profile! Feel free to explore my repositories and connect.
-\</p>
+\<p align="left">   \<a href="[https://www.devnurul.com/](https://www.devnurul.com/)" target="\_blank">     \<img src="[https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=google-chrome&logoColor=white](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge\&logo=google-chrome\&logoColor=white)" alt="Portfolio" />   \</a>   \<a href="[https://www.linkedin.com/in/devnurul/](https://www.linkedin.com/in/devnurul/)" target="\_blank">     \<img src="[https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn" />   \</a>   \<a href="[https://github.com/Nurulpro](https://github.com/Nurulpro)" target="\_blank">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub" />   \</a>   \<a href="[https://gitlab.com/Nurulni](https://gitlab.com/Nurulni)" target="\_blank">     \<img src="[https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white](https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge\&logo=gitlab\&logoColor=white)" alt="GitLab" />   \</a> \</p>
+
+📧 **Email:** [wedevnurul@gmail.com](mailto\:wedevnurul@gmail.com)
+
+🌐 **Website:** [www.devnurul.com](https://www.devnurul.com/)
+
+---
+
+⭐ **Thanks for visiting my profile!**
+
+Feel free to explore my repositories, check out my projects, and connect with me. Let's build something meaningful together!
+
